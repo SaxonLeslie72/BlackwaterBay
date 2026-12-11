@@ -1,0 +1,2 @@
+BLACKWATER BAY — GitHub Pages release candidate
+Upload the CONTENTS of this folder to the repository root. Enable Pages from main / root. Student entry: index.html. Teacher entry: teacher.html (preview mode, no student progress changes). Teacher page is public if hosted in a public repository; for private teacher use keep a local copy or separate restricted host. Progress is browser-local, not synced. Test on the actual Chromebook and hosted URL before assigning.
